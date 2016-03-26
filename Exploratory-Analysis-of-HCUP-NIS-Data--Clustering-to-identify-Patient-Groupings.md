@@ -23,8 +23,8 @@ Clustering Algorithm: K means Algorithm
 Number of clusters chosen: 5
 Choosing number of ks based on elbow method on the SSE plot.
  ![](https://github.com/sarigopiram/Data-Mining/blob/master/Images/kselection.png)
-[Code](https://github.com/sarigopiram/Data-Mining/blob/master/hcup_nis_2012/Cluster.r)
 Implementation Language: R
+https://github.com/sarigopiram/Data-Mining/blob/master/hcup_nis_2012/Cluster.r
 
 ### CLUSTER RESULTS
 ![](https://github.com/sarigopiram/Data-Mining/blob/master/Images/cluster1.png)
