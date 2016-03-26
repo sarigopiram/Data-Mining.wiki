@@ -29,6 +29,7 @@ BEFORE ![](https://github.com/sarigopiram/Data-Mining/blob/master/Images/misisng
 ### IMPLEMENTATION OVERVIEW:  
 Choice of programming language: R  
 External libraries used: VIM, Hmisc, VIM, FSelector, e1071, caret  
+https://github.com/sarigopiram/Data-Mining/blob/master/hcup_nis_2012/naivebayes.r
 
 ### MODEL STATISTICS AND SUMMARY:  
 ![](https://github.com/sarigopiram/Data-Mining/blob/master/Images/naivebayes.png)
