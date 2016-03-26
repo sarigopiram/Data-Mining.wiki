@@ -19,11 +19,21 @@ Class Label - Dispuniform
 Key Features Identified - died, tran_out, drg, procccs_216, hcc_79, chronic_cond_indicator, aprdrg_risk_mortality, comorb_htn_c, procccs_54, aprdrg_severity, comorb_lytes, hcc_80, hcc_47, comorb_chf, age, hcc_111, ndx, hcc_21, comorb_renlfail, age_neonate
 Model Accuracy - 81.38%
 
-
-
 Handling Missing Values:
 
 We followed simple imputation strategies as imputing continuous values by their mean and factor variables by the highest frequent factor.  The below plot ensures that all missing values were handled in the dataset.
+
+Feature Selection:  Chi squared feature selection was chosen as the feature selection model as it is can be applied to categorical data to asses how likely that the observed difference between the sets aroused by chance. If also assess whether the paired observations on two variables are independent of each other. Hence this is considered as the one of the most appropriate choice of feature selection for Naïve bayes as naïve bayes underlies on the independent assumption. The attribute importance cut off was taken to be 0.19.
+
+Splitting the dataset: The dataset was split into Training, Validation and Test partitions. The training and validation together consisted on 80% of the dataset and Test was 20%. From the training and validation partition, 90% followed the training partition and 10% fell into validation set.
+Implementation Overview:
+Choice of programming language: R
+External libraries used: VIM, Hmisc, VIM, FSelector, e1071, caret
+
+Model Statistics and Summary:
+
+
+
 
 
 
