@@ -1,5 +1,3 @@
-## PREDICT THE VARIOUS DISPOSITION SCENARIOS / IN TRANSITION CARE UNITS FOR PATIENTS
-
 ### INTRODUCTION:  
 Transitional Care refers to the coordination and continuity of health care during a movement from one healthcare setting to either another or to home. The possible values are 
 * Routine
