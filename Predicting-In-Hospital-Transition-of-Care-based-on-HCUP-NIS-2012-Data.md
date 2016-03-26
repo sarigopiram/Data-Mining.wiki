@@ -31,11 +31,11 @@ Choice of programming language: R
 External libraries used: VIM, Hmisc, VIM, FSelector, e1071, caret  
 
 ### MODEL STATISTICS AND SUMMARY:  
-
+![](https://github.com/sarigopiram/Data-Mining/blob/master/Images/naivebayes.png)
 
 ## INSIGHTS FROM DATA:
 The prediction of disposition based on the patient characteristics can be summarized in the below table.
-
+![](https://github.com/sarigopiram/Data-Mining/blob/master/Images/disposition.png)
 
 
 
