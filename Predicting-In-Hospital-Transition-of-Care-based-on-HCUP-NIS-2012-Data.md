@@ -1,3 +1,18 @@
+PREDICTING IN_HOSPITAL TRANSITION OF CARE:
+
+Transitional Care refers to the coordination and continuity of health care during a movement from one healthcare setting to either another or to home. The possible values are 
+1. Routine
+2. Transfer to short-term hospital 
+3. Other transfers (Skilled nursing/ Intermediate/ Other type of facility) 
+4. Home health care 
+5. Against medical advice 
+6. Died in hospital 
+7. Discharged alive, Destination Unknown 
+
+Relevance of the problem
+
+
+
 Data Preparation
 
 The HCUP National In-Patient Sample dataset comprised of 7295289 patient details, split into 4 files- patient, hospital, comorbidity and shared in password protected .asc format. The first step in data preparation was converting the data into pipe delimited format and loading into a local database (postgres SQL). Fact_patient table was the primary table holding the patient data which key_nis as the primary key. The Fact_patient table contains different diagnosis (max 25), procedures(max 15) for each patients. This data is pivoted down to the dim_icd table where icd_code indicates the various diagnosis/procedures.
@@ -7,17 +22,6 @@ Owing to the huge volume of data, major hurdles faced and the actions taken in d
 3.	Sampling the data: Due to the huge data volume and hardware resource inadequacies, we took a random sample of 50000 records from the above described master dataset.
 
 FORECAST THE VARIOUS DISPOSITION SCENARIOS / IN TRANSITION CARE UNITS FOR PATIENTS
-
-MODEL SUMMARY
-Choice of Algorithm - Naïve Bayes
-Implementation Language - R
-Feature Selection method - Chi Squared Feature Selection
-Size of Training dataset - 36000
-Size of Validation dataset - 4000
-Size of Test Dataset - 10000
-Class Label - Dispuniform
-Key Features Identified - died, tran_out, drg, procccs_216, hcc_79, chronic_cond_indicator, aprdrg_risk_mortality, comorb_htn_c, procccs_54, aprdrg_severity, comorb_lytes, hcc_80, hcc_47, comorb_chf, age, hcc_111, ndx, hcc_21, comorb_renlfail, age_neonate
-Model Accuracy - 81.38%
 
 Handling Missing Values:
 
