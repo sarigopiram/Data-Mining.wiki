@@ -22,6 +22,7 @@ The next process was to create a master dataset where each row represents a join
 **Sampling the data:**  
 Due to the huge data volume and hardware resource inadequacies, we took a random sample of 50000 records from the above described master dataset.  
 **Handling Missing Values:** We followed simple imputation strategies as imputing continuous values by their mean and factor variables by the highest frequent factor.  The below plot ensures that all missing values were handled in the dataset.  
+https://github.com/sarigopiram/Data-Mining/blob/master/Images/misisngvalues.png   https://github.com/sarigopiram/Data-Mining/blob/master/Images/nomissingvalues.png
 **Feature Selection:**  Chi squared feature selection was chosen as the feature selection model as it is can be applied to categorical data to asses how likely that the observed difference between the sets aroused by chance. If also assess whether the paired observations on two variables are independent of each other. Hence this is considered as the one of the most appropriate choice of feature selection for Naïve bayes as naïve bayes underlies on the independent assumption. The attribute importance cut off was taken to be 0.19.  
 **Splitting the dataset:** The dataset was split into Training, Validation and Test partitions. The training and validation together consisted on 80% of the dataset and Test was 20%. From the training and validation partition, 90% followed the training partition and 10% fell into validation set.   
 
