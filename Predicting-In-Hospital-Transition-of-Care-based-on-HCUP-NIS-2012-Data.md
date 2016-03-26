@@ -1,13 +1,13 @@
 PREDICTING IN_HOSPITAL TRANSITION OF CARE:
 
 Transitional Care refers to the coordination and continuity of health care during a movement from one healthcare setting to either another or to home. The possible values are 
-1. Routine
-2. Transfer to short-term hospital 
-3. Other transfers (Skilled nursing/ Intermediate/ Other type of facility) 
-4. Home health care 
-5. Against medical advice 
-6. Died in hospital 
-7. Discharged alive, Destination Unknown 
+* Routine
+* Transfer to short-term hospital 
+* Other transfers (Skilled nursing/ Intermediate/ Other type of facility) 
+* Home health care 
+* Against medical advice 
+* Died in hospital 
+* Discharged alive, Destination Unknown 
 
 Relevance of the problem
 
@@ -17,9 +17,9 @@ Data Preparation
 
 The HCUP National In-Patient Sample dataset comprised of 7295289 patient details, split into 4 files- patient, hospital, comorbidity and shared in password protected .asc format. The first step in data preparation was converting the data into pipe delimited format and loading into a local database (postgres SQL). Fact_patient table was the primary table holding the patient data which key_nis as the primary key. The Fact_patient table contains different diagnosis (max 25), procedures(max 15) for each patients. This data is pivoted down to the dim_icd table where icd_code indicates the various diagnosis/procedures.
 Owing to the huge volume of data, major hurdles faced and the actions taken in data preparation can be summarized as follows:
-1.	Pivoting the diagnosis and procedures: As per the dataset, a patient can have a maximum of 25 diagnosis and 6 procedures. This data had to be rolled up and pivoted to make the analysis efficient. Hence the diagnosis were rolled up based on the hcc codes and the procedure were rolled up based on the ccs codes. The mappings for both of them are added in the Appendix 1, additional datasets. Hence there were totally 64 HCC groupings for around more than 3000 diagnosis codes and 235 CCS procedure groupings. This data along with the comorbidity codes is pivoted up using feature hashing(Dummy coding). 
-2.	Structuring the data: The next process was to create a master dataset where each row represents a join of data from the four files at a patient level. This contained patient level data from the fact_patient table joined with the hospital dimensions and hcc, procedures and comorbidity groupings detailed in point 1. The master table contained 399 columns of 7295289 records.  
-3.	Sampling the data: Due to the huge data volume and hardware resource inadequacies, we took a random sample of 50000 records from the above described master dataset.
+1. Pivoting the diagnosis and procedures: As per the dataset, a patient can have a maximum of 25 diagnosis and 6 procedures. This data had to be rolled up and pivoted to make the analysis efficient. Hence the diagnosis were rolled up based on the hcc codes and the procedure were rolled up based on the ccs codes. The mappings for both of them are added in the Appendix 1, additional datasets. Hence there were totally 64 HCC groupings for around more than 3000 diagnosis codes and 235 CCS procedure groupings. This data along with the comorbidity codes is pivoted up using feature hashing(Dummy coding). 
+2. Structuring the data: The next process was to create a master dataset where each row represents a join of data from the four files at a patient level. This contained patient level data from the fact_patient table joined with the hospital dimensions and hcc, procedures and comorbidity groupings detailed in point 1. The master table contained 399 columns of 7295289 records.  
+3. Sampling the data: Due to the huge data volume and hardware resource inadequacies, we took a random sample of 50000 records from the above described master dataset.
 
 FORECAST THE VARIOUS DISPOSITION SCENARIOS / IN TRANSITION CARE UNITS FOR PATIENTS
 
