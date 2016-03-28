@@ -6,4 +6,6 @@ Welcome to the Data-Mining wiki!
 
 3. [Predict In Patient Transition of care based on HCUP data](https://github.com/sarigopiram/Data-Mining/wiki/Predicting-In-Hospital-Transition-of-Care-based-on-HCUP-NIS-2012-Data)
 
+4.  [Cluster Analysis of Democrat Primary Votes](https://www.kaggle.com/saritharam/d/benhamner/2016-us-election/cluster-analysis-of-democrat-primary-vot/notebook)
+
 
