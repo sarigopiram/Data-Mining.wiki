@@ -1,5 +1,9 @@
 Welcome to the Data-Mining wiki!
 
-Cost Prediction Model on HCUP DATA:[Cost prediction](https://github.com/sarigopiram/Data-Mining/wiki/Cost-Prediction-Model-Based-on-HCUP-NIS-Data)
+1. [Cost prediction Model on HCUP data](https://github.com/sarigopiram/Data-Mining/wiki/Cost-Prediction-Model-Based-on-HCUP-NIS-Data)
+
+2. [Clustering on HCUP data](https://github.com/sarigopiram/Data-Mining/wiki/Exploratory-Analysis-of-HCUP-NIS-Data--:-Clustering-to-identify-Patient-Groupings)
+
+3. [Predict In Patient Transition of care based on HCUP data](https://github.com/sarigopiram/Data-Mining/wiki/Predicting-In-Hospital-Transition-of-Care-based-on-HCUP-NIS-2012-Data)
 
 
