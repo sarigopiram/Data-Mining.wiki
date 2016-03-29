@@ -10,7 +10,7 @@ Welcome to the Data-Mining wiki!
 
 5. [NLP- Extract movie data from Wikipedia dump](https://github.com/sarigopiram/Data-Mining/tree/master/nlp)
 
-6. [NLP- Extract movie data from Wikipedia dump](https://github.com/sarigopiram/Data-Mining/tree/master/nlp)
+6. [Sentiment Analysis ](https://github.com/sarigopiram/Data-Mining/tree/master/Sentiment%20Analysis)
 
 https://github.com/sarigopiram/Data-Mining/tree/master/Sentiment%20Analysis
 
