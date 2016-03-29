@@ -1,4 +1,4 @@
-Welcome to the Data-Mining wiki!
+Data Mining Code of Saritha Ramkumar
 
 1. [Cost prediction Model on HCUP data](https://github.com/sarigopiram/Data-Mining/wiki/Cost-Prediction-Model-Based-on-HCUP-NIS-Data)
 
