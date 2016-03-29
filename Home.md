@@ -8,4 +8,5 @@ Welcome to the Data-Mining wiki!
 
 4.  [Cluster Analysis of Democrat Primary Votes](https://www.kaggle.com/saritharam/d/benhamner/2016-us-election/cluster-analysis-of-democrat-primary-vot/notebook)
 
+5. [NLP- Extract movie data from Wikipedia dump](https://github.com/sarigopiram/Data-Mining/tree/master/nlp)
 
